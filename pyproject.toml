@@ -1,8 +1,32 @@
 [project]
-name = "inspire12-youtube-transcript"
+name = "knowledge-scrapper"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "fastapi==0.115.12",
+    "googletrans==4.0.2",
+    "mcp>=1.27.1",
+    "pytube==15.0.0",
+    "uvicorn==0.34.2",
+    "youtube-transcript-api==1.0.3",
+]
 
+[project.scripts]
+extract-transcript = "transcript_extractor.extractor:solve"
+knowledge-scrapper = "transcript_extractor.cli:main"
+knowledge-scrapper-harness = "transcript_extractor.harness:main"
+knowledge-scrapper-mcp = "transcript_extractor.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["transcript_extractor"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.3",
+]

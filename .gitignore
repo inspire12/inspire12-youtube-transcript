@@ -8,4 +8,4 @@ output/**
 __pycache__/
 *.pyc
 .python-version
-uv.lock
+plans/*.json
