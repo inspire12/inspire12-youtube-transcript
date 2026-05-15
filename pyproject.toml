@@ -14,9 +14,6 @@ dependencies = [
 ]
 
 [project.scripts]
-extract-transcript = "transcript_extractor.extractor:solve"
-knowledge-scrapper = "transcript_extractor.cli:main"
-knowledge-scrapper-harness = "transcript_extractor.harness:main"
 knowledge-scrapper-mcp = "transcript_extractor.mcp_server:main"
 
 [build-system]

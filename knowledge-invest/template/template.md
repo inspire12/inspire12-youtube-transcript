@@ -4,8 +4,8 @@ topic:
 original_url: 
 original_md: 
 related_topic:
-  - "[algorithm.md](../tag/algorithm.md)}"
-  - "[db.md](../tag/db.md)"
+  - "[growth.md](tag/growth.md)"
+  - "[moat.md](tag/moat.md)"
 interest:
 created_at: 
 ---

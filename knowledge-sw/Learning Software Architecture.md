@@ -7,7 +7,7 @@ related_topic:
   - "[tech/architecture.md](tag/tech/architecture.md)"
   - "[tech/monitor.md](tag/tech/monitor.md)"
   - "[tech/network.md](tag/tech/network.md)"
-  - "[tech/software.md](tag/tech/software.md)"
+  - "[tecㅌh/software.md](tag/tech/software.md)"
 ---
 
 ## 정의
